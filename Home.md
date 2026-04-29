@@ -8,6 +8,6 @@ For catching up:
 
 1 non-lecture document left to convert to latex
 
-53 things from my list of content for levels 3 and 5 to write up
+52 things from my list of content for level 5 to write up
 
-Total: 166
+Total: 165
