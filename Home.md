@@ -6,8 +6,6 @@ For catching up:
 
 64 lectures left to convert to latex
 
-1 non-lecture document left to convert to latex
-
 52 things from my list of content for level 5 to write up
 
-Total: 117
+Total: 116
