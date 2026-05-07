@@ -4,8 +4,8 @@ Undergraduate levels will be complete when I attend the lectures.
 
 For catching up:
 
-47 lectures left to convert to latex
+42 lectures left to convert to latex
 
 52 things from my list of content for level 5 to write up
 
-Total: 99
+Total: 94
